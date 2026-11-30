@@ -1758,8 +1758,8 @@ __metadata:
     "@stillmap/react": "workspace:^"
     "@stillmap/sources": "workspace:^"
     "@stillmap/styles": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     eslint: "npm:^10.15.0"
     prettier: "npm:^3.10.1"
@@ -1785,8 +1785,8 @@ __metadata:
     "@stillmap/react": "workspace:^"
     "@stillmap/serve": "workspace:^"
     "@stillmap/sources": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     eslint: "npm:^10.15.0"
     next: "npm:^16.4.6"
@@ -1808,7 +1808,7 @@ __metadata:
     "@mapbox/vector-tile": "npm:^3.0.0"
     "@resvg/resvg-js": "npm:^2.6.2"
     "@types/mapbox__vector-tile": "npm:^2.0.0"
-    "@types/node": "npm:^26.6.6"
+    "@types/node": "npm:^26.6.7"
     "@vitest/coverage-v8": "npm:^5.1.1"
     eslint: "npm:^10.15.0"
     opentype.js: "npm:^2.0.0"
@@ -1836,8 +1836,8 @@ __metadata:
     "@resvg/resvg-js": "npm:^2.6.2"
     "@stillmap/core": "workspace:^"
     "@stillmap/sources": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.1"
     eslint: "npm:^10.15.0"
@@ -1861,7 +1861,7 @@ __metadata:
     "@commitlint/cli": "npm:^21.2.4"
     "@vitest/coverage-v8": "npm:^5.1.1"
     husky: "npm:^9.1.7"
-    lint-staged: "npm:^17.6.1"
+    lint-staged: "npm:^17.6.2"
     prettier: "npm:^3.10.1"
     rimraf: "npm:^6.1.4"
     sort-package-json: "npm:^4.1.0"
@@ -1882,8 +1882,8 @@ __metadata:
     "@stillmap/core": "workspace:^"
     "@stillmap/react": "workspace:^"
     "@stillmap/sources": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.1"
     eslint: "npm:^10.15.0"
@@ -1906,7 +1906,7 @@ __metadata:
     "@abinnovision/prettier-config": "npm:^2.2.0"
     "@internal/tsconfig": "workspace:*"
     "@stillmap/core": "workspace:^"
-    "@types/node": "npm:^26.6.6"
+    "@types/node": "npm:^26.6.7"
     "@vitest/coverage-v8": "npm:^5.1.1"
     eslint: "npm:^10.15.0"
     prettier: "npm:^3.10.1"
@@ -1926,8 +1926,8 @@ __metadata:
     "@stillmap/core": "workspace:^"
     "@stillmap/react": "workspace:^"
     "@stillmap/sources": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.1"
     eslint: "npm:^10.15.0"
@@ -2090,12 +2090,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^26.6.6":
-  version: 26.6.6
-  resolution: "@types/node@npm:26.6.6"
+"@types/node@npm:^26.6.7":
+  version: 26.6.7
+  resolution: "@types/node@npm:26.6.7"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10/07c6c6fc1f5cc89c700ac9ebcebd42b000fef234bf0b80e9461a8f077105f15faf16df95b83745e0c0e37338d1fbc28cb402ef27b5787fd7a57b492c926ff7ae
+  checksum: 10/6990282cd7f25609da26bca026f9ab62c94bf67b82c38b81608a8d6b34d51b7e91a95831b0dc55fa9c9d8066bc3b0def95308b1a61a275e6dd228ef82689bc44
   languageName: node
   linkType: hard
 
@@ -2108,12 +2108,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:^19.3.0":
-  version: 19.3.0
-  resolution: "@types/react@npm:19.3.0"
+"@types/react@npm:^19.3.1":
+  version: 19.3.1
+  resolution: "@types/react@npm:19.3.1"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10/2f4589222fd9c512e1ef78e65f334ade8777400add8ec0803fcc3a044761679b7984ba8410a890af24255383c3251a568bb692b60acfa22397ba0a64b2e032bf
+  checksum: 10/5959f82d9cc3827b460d53d016fb4006f998df22c187101beb11f15a2a0207b2ce6c808eea3412ad283456aa289dca918ae668684c36e50a14a1e673d593d098
   languageName: node
   linkType: hard
 
@@ -4032,9 +4032,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:^17.6.1":
-  version: 17.6.1
-  resolution: "lint-staged@npm:17.6.1"
+"lint-staged@npm:^17.6.2":
+  version: 17.6.2
+  resolution: "lint-staged@npm:17.6.2"
   dependencies:
     picomatch: "npm:^4.0.7"
     string-argv: "npm:^0.4.0"
@@ -4045,7 +4045,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10/d449ca6c269e058feb796dd629dbe4393254f56d05d95101edd6baa4519d3cf098f3f9bb628eff15819f64fa76a0dbf8829218bfb2d4199b1089d8fb28e0247c
+  checksum: 10/51e75c0d1dadefd0a4769c9057acfe593e484d7c52e885a825e0aef298fa15d466b81ff1da0a20711bc8f5d282e7e5f14281c0d4790e3ec5b60a6c1e7df41bcc
   languageName: node
   linkType: hard
 
@@ -4904,8 +4904,8 @@ __metadata:
     "@stillmap/core": "workspace:^"
     "@stillmap/react": "workspace:^"
     "@stillmap/sources": "workspace:^"
-    "@types/node": "npm:^26.6.6"
-    "@types/react": "npm:^19.3.0"
+    "@types/node": "npm:^26.6.7"
+    "@types/react": "npm:^19.3.1"
     "@types/react-dom": "npm:^19.3.0"
     "@vitest/coverage-v8": "npm:^5.1.1"
     esbuild: "npm:^0.28.2"
