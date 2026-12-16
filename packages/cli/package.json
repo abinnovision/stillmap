@@ -59,7 +59,7 @@
 		"@stillmap/core": "workspace:^",
 		"@stillmap/react": "workspace:^",
 		"@stillmap/sources": "workspace:^",
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"@types/react": "^19.3.3",
 		"@types/react-dom": "^19.3.0",
 		"@vitest/coverage-v8": "^5.1.2",
