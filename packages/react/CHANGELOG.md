@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.3.3](https://github.com/abinnovision/stillmap/compare/react-v0.3.2...react-v0.3.3) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **react:** Synchronize stillmap versions
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @stillmap/core bumped to 0.3.3
+    * @stillmap/sources bumped to 0.3.3
+
 ## [0.3.2](https://github.com/abinnovision/stillmap/compare/react-v0.3.1...react-v0.3.2) (2026-10-21)
 
 
