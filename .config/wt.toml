@@ -1,0 +1,3 @@
+# pre-start blocks, so the worktree is ready (deps, built packages) before switching into it.
+pre-start = "mise run setup-dev"
+pre-remove = "mise run teardown-dev"
