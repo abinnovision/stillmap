@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.3](https://github.com/abinnovision/stillmap/compare/core-v0.3.2...core-v0.3.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump opentype.js from 2.0.0 to 2.0.1 in the production-dependencies group ([#104](https://github.com/abinnovision/stillmap/issues/104)) ([e1deb66](https://github.com/abinnovision/stillmap/commit/e1deb663fe8b0ae72b662f0e70a16dd03af338bb))
+* **deps:** bump pbf from 5.1.2 to 5.2.0 in the production-dependencies group ([#89](https://github.com/abinnovision/stillmap/issues/89)) ([749e961](https://github.com/abinnovision/stillmap/commit/749e9610d48f30ae652f09551c2744c19fe4da91))
+* **deps:** bump pbf from 5.2.0 to 5.2.1 in the production-dependencies group ([#96](https://github.com/abinnovision/stillmap/issues/96)) ([502db89](https://github.com/abinnovision/stillmap/commit/502db89b3d1c011d9ce65c8905e89384b8b09cda))
+
 ## [0.3.2](https://github.com/abinnovision/stillmap/compare/core-v0.3.1...core-v0.3.2) (2026-10-21)
 
 

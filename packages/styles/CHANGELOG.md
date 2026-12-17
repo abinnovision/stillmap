@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.3](https://github.com/abinnovision/stillmap/compare/styles-v0.3.2...styles-v0.3.3) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **styles:** Synchronize stillmap versions
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @stillmap/core bumped to 0.3.3
+    * @stillmap/react bumped to 0.3.3
+  * devDependencies
+    * @stillmap/sources bumped to 0.3.3
+
 ## [0.3.2](https://github.com/abinnovision/stillmap/compare/styles-v0.3.1...styles-v0.3.2) (2026-10-21)
 
 
