@@ -1,0 +1,29 @@
+{
+	"permissions": {
+		"allow": ["WebSearch", "Bash(yarn:*)", "Bash(mise run:*)", "Skill(abi:*)"]
+	},
+	"extraKnownMarketplaces": {
+		"abi": {
+			"source": {
+				"source": "github",
+				"repo": "abinnovision/skills"
+			}
+		}
+	},
+	"enabledPlugins": {
+		"abi@abi": true
+	},
+	"hooks": {
+		"Stop": [
+			{
+				"hooks": [
+					{
+						"type": "command",
+						"command": "hk agent stop-hook --target claude-code --timeout 570",
+						"timeout": 600
+					}
+				]
+			}
+		]
+	}
+}

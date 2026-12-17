@@ -46,8 +46,10 @@ Benchmark baselines are per-machine and gitignored, one file per case under
 `packages/core/bench/.baseline/`. The bench fixtures only cover the z13 Hamburg
 tiles, so most of the dense canvas is empty on purpose.
 
-Requires corepack (`corepack enable`) so `yarn` resolves to the 4.18.0 pinned in
-`packageManager`.
+`mise run setup-dev` sets up a checkout: it installs the tools pinned in
+`.config/mise.toml` (yarn follows `packageManager`), the dependencies and the
+git hooks in `.config/hk.pkl`, then builds the packages. `yarn start:dev` runs
+`examples/nextjs`.
 
 ## Rules
 
@@ -65,9 +67,8 @@ Requires corepack (`corepack enable`) so `yarn` resolves to the 4.18.0 pinned in
 - Tabs, 80 columns. Prettier is authoritative; run `yarn fix` rather than
   arguing with it.
 - Conventional Commits. Never add `Co-Authored-By` trailers or mention tooling in
-  commit messages or pull request bodies. Note that
-  `@abinnovision/commitlint-config` enforces `type-enum` but not `type-empty` or
-  `subject-empty`, so a message with no type at all passes locally.
+  commit messages or pull request bodies. The `commit-msg` hook in
+  `.config/hk.pkl` checks the format.
 - Public types are `readonly` throughout and live in `@stillmap/core`.
   Discriminated unions use a `kind` field.
 - No enums. `isolatedModules` is on and enums do not tree-shake.

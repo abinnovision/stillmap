@@ -13,3 +13,11 @@ tab_width = 2
 indent_size = 2
 tab_size = 2
 indent_style = space
+
+[*.sh]
+switch_case_indent = true
+space_redirects = true
+
+[*.md]
+indent_style = space
+indent_size = 2

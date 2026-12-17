@@ -1,0 +1,25 @@
+{
+	"$schema": "https://t3.codes/schema/t3.json",
+	"defaultThreadEnvMode": "worktree",
+	"scripts": [
+		{
+			"name": "Setup worktree",
+			"command": "mise run setup-dev",
+			"icon": "configure",
+			"runOnWorktreeCreate": true,
+			"async": false
+		},
+		{
+			"name": "Dev",
+			"command": "yarn start:dev",
+			"icon": "play",
+			"stopOnSettle": true
+		},
+		{
+			"name": "Teardown worktree",
+			"command": "mise run teardown-dev",
+			"icon": "configure",
+			"runOnSettle": true
+		}
+	]
+}

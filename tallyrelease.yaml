@@ -28,13 +28,17 @@ groups:
 # Changes here rebuild every unit (added to the node plugin defaults:
 # yarn.lock, .yarnrc.yml, root package.json, tsconfig*.json, turbo.json).
 globalInputs:
-  - .tool-versions
+  - .config/mise.toml
 
 ignore:
   - "*.md"
   - .github/**
-  - .husky/**
+  - .claude/**
+  - .config/hk.pkl
+  - .config/mise/**
+  - .config/wt.toml
   - .devcontainer/**
   - .codesandbox/**
+  - t3.json
   - .editorconfig
   - .gitattributes
