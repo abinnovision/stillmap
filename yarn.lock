@@ -1669,7 +1669,7 @@ __metadata:
     "@types/node": "npm:^26.6.12"
     "@vitest/coverage-v8": "npm:^5.1.2"
     eslint: "npm:^10.17.0"
-    opentype.js: "npm:^2.0.1"
+    opentype.js: "npm:^2.0.2"
     pbf: "npm:^5.2.1"
     prettier: "npm:^3.10.2"
     tsx: "npm:^4.23.15"
@@ -3952,12 +3952,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"opentype.js@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "opentype.js@npm:2.0.1"
+"opentype.js@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "opentype.js@npm:2.0.2"
   bin:
     ot: bin/ot
-  checksum: 10/bff99cda9c70050933227415e7ac367a43738a3407249eb07c83ba2e3d3842ba9da608eba31c2b6be23dba291137b3f17ea8cfa75b1d45a7f90ebe0beb13bd22
+  checksum: 10/053cfb345c704b5e4b08aebc0a4f7b174431de01b8342c024ae4451703a7f976a52f880d04adeb23713cba76e7e2593ca8a4a31e9060e88f9c3bf7ce7f2950a0
   languageName: node
   linkType: hard
 
