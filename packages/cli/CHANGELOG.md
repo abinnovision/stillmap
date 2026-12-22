@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.3.3](https://github.com/abinnovision/stillmap/compare/cli-v0.3.2...cli-v0.3.3) (2026-12-17)
+
+
+### Miscellaneous Chores
+
+* **cli:** Synchronize stillmap versions
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * @stillmap/core bumped to 0.3.3
+    * @stillmap/react bumped to 0.3.3
+    * @stillmap/sources bumped to 0.3.3
+  * peerDependencies
+    * @stillmap/core bumped to 0.3.3
+    * @stillmap/react bumped to 0.3.3
+
 ## [0.3.2](https://github.com/abinnovision/stillmap/compare/cli-v0.3.1...cli-v0.3.2) (2026-10-21)
 
 
