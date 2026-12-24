@@ -41,7 +41,7 @@
 		"@vitest/coverage-v8": "^5.1.2",
 		"prettier": "^3.10.3",
 		"rimraf": "^6.1.5",
-		"sort-package-json": "^4.1.0",
+		"sort-package-json": "^4.2.0",
 		"turbo": "2.11.17",
 		"vite": "^8.4.4",
 		"vitest": "^5.1.2"
